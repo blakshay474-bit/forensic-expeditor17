@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forensic Expeditor — Case Analysis Platform</title>
+    <meta name="description"
+        content="Forensic Expeditor: Advanced forensic science case analysis and evidence management platform for criminal investigations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=Crimson+Pro:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Scanner Line Effect -->
+    <div class="scanner-line"></div>
+
+    <!-- ==================== HEADER ==================== -->
+    <header>
+        <div class="logo">
+            <div class="logo-icon"><span>FX</span></div>
+            FORENSIC EXPEDITOR
+        </div>
+        <nav>
+            <a href="#cases">Cases</a>
+            <a href="#tools">Lab Tools</a>
+            <a href="#stats">Analytics</a>
+        </nav>
+        <div class="header-meta">
+            <span class="clock" id="clock">00:00:00 UTC</span>
+            <div style="display:flex;align-items:center;gap:6px">
+                <div class="status-dot"></div>
+                <span>ONLINE</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero">
+        <div>
+            <h1>DECODE THE<br><em>EVIDENCE</em></h1>
+            <p class="hero-desc">
+                Advanced forensic case analysis platform — powering criminal investigations
+                with precision DNA profiling, digital trace evidence analysis, and
+                multi-jurisdictional case management.
+            </p>
+            <div class="cta-group">
+                <button class="btn btn-primary" data-scroll-to="cases">BROWSE CASES</button>
+                <button class="btn" data-scroll-to="tools">LAB TOOLS</button>
+            </div>
+        </div>
+
+        <div class="stats-panel levitate" id="stats" style="animation-delay:0.5s">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-num" data-target="14829">0</div>
+                    <div class="stat-label">Total Cases</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num" data-target="11204">0</div>
+                    <div class="stat-label">Solved</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num" data-target="8391">0</div>
+                    <div class="stat-label">DNA Profiles</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num" data-target="22750">0</div>
+                    <div class="stat-label">Reports</div>
+                </div>
+            </div>
+            <div class="live-feed">
+                <h4>LIVE CASE FEED</h4>
+                <div id="feed-container"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SEARCH BAR ==================== -->
+    <section class="search-section">
+        <div class="search-wrap">
+            <input type="text" id="searchInput" placeholder="Search cases by keyword, ID, or evidence type..."
+                autocomplete="off">
+        </div>
+    </section>
+
+    <!-- ==================== CASES GRID ==================== -->
+    <section class="cases-section" id="cases">
+        <h2 class="section-title">ACTIVE CASES</h2>
+        <div class="cases-grid" id="casesGrid"></div>
+    </section>
+
+    <!-- ==================== FORENSIC TOOLS ==================== -->
+    <section class="tools-section" id="tools">
+        <h2 class="section-title">FORENSIC MODULES</h2>
+        <div class="tools-grid" id="toolsGrid"></div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <p>⬡ CLASSIFIED — <span>FORENSIC EXPEDITOR</span> v3.7.2 BUILD 20260302 — AUTHORIZED PERSONNEL ONLY ⬡</p>
+    </footer>
+
+    <!-- ==================== CASE DETAIL MODAL ==================== -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modalContent"></div>
+    </div>
+
+    <!-- Main Application Script -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
